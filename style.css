@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+.container{
+    background: rgb(69, 32, 114);
+    position: absolute;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heart{
+   position: relative;
+    width: 200px;
+    height:200px;
+    background:  rgb(160, 18, 18);
+    transform: rotate(45deg)translate(10px,10px);
+    border-radius: 2px;
+    animation: 1s beat linear infinite;
+    
+   
+}
+
+.heart::before{
+    content: '';
+    width:100%;
+    height:100%;
+    background: rgb(160, 18, 18);
+    position: absolute;
+    top:-50%;
+    left: 0;
+    border-radius: 50%;
+
+
+}
+
+.heart::after{
+    content: '';
+    width:100%;
+    height:100%;
+    background: rgb(160, 18, 18);
+    position: absolute;
+    top:0;
+    right: 50%;
+    border-radius: 50%;
+}
+
+@keyframes beat{
+
+    0%{
+        transform: rotate(45deg)translate(10px,10px) scale(1);
+    }
+
+    15%{
+        transform: rotate(45deg)translate(10px,10px) scale(1.2);
+    }
+
+    25%{
+        transform: rotate(45deg)translate(10px,10px) scale(1.4);
+    }
+
+    50%{
+        transform: rotate(45deg)translate(10px,10px) scale(1.6);
+    }
+
+    75%{
+        transform: rotate(45deg)translate(10px,10px) scale(1.4);
+    }
+
+    90%{
+        transform: rotate(45deg)translate(10px,10px) scale(1.2);
+    }
+
+    100%{
+        transform: rotate(45deg)translate(10px,10px) scale(1);
+    }
+
+}
